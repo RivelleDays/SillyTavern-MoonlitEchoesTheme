@@ -15,6 +15,7 @@
         "zh-cn": "i18n/zh-cn.json",
         "ko-kr": "i18n/ko-kr.json",
         "vi-vn": "i18n/vi-vn.json",
-        "th-th": "i18n/th-th.json"
+        "th-th": "i18n/th-th.json",
+        "fr-fr": "i18n/fr-fr.json"
     }
 }
